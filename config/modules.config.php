@@ -30,4 +30,5 @@ return [
     'Laminas\\ApiTools\\Versioning',
     'Laminas\\ZendFrameworkBridge',
     'Application',
+    'LaminaApiExample',
 ];
